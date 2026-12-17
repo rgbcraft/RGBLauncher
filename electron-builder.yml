@@ -47,6 +47,7 @@ linux:
     - target: 'deb'
       arch:
         - x64
+        - arm64
   maintainer: 'RGBcraft Team'
   icon: "build/icon-1024x1024.png"
   vendor: 'RGBcraft Team'
